@@ -1,16 +1,6 @@
 public class CanteenBill {
     public static void main(String[] args) {
 
-        int a = 50;
-        int b = 30;
-        int c = 20;
-        int unused = 100;
-
-        int total = a + b;
-        total = total + c;
-
-        System.out.println("Food Price: " + a);
-        System.out.println("Food Price: " + a);
-        System.out.println("Total Bill: " + total);
+        System.out.println("HelloWorld");
     }
 }
